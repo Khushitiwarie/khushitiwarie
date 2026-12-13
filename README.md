@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Khushi Tiwari.
 
-<!--
-**Khushitiwarie/khushitiwarie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A keen learner and a problem solver who enjoys turning ideas into real-world projects.
 
-Here are some ideas to get you started:
+Currently working with Java, exploring backend engineering and algorithms, and understanding how systems work by building that comes to mind.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Simply someone who wants to understand how things work, and to make them functional.
+
+# My interests
+
+`Java` · `Backend Engineering` · `System Design`
+
+---
+
+*Yet to be the best*
